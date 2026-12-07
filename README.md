@@ -176,10 +176,7 @@ Antes de lanzar la exportación completa puedes comprobar que la autenticación 
 
 ```bash
 sudo apt install parallel curl -y
-curl -L -o Z2C-v2.4.0.tar.gz https://nube.masnet.ec/s/kZktWzSiPPPiG5C/download
-sudo mv Z2C-v2.4.0.tar.gz /opt/
-cd /opt
-sudo tar zvxf Z2C-v2.4.0.tar.gz
+git clone https://github.com/razametal/z2c.git /opt/Z2C
 sudo chown -R zimbra:zimbra /opt/Z2C
 sudo chmod +x /opt/Z2C/{z2c.sh,z2c_run.sh,z2c_task.sh,restore.sh}
 
